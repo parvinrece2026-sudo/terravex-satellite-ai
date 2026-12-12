@@ -1,0 +1,7 @@
+{
+    "experiment": "003",
+    "split": "test",
+    "accuracy": 0.8181481481481482,
+    "macro_f1": 0.8101615221721932,
+    "test_samples": 2700
+}

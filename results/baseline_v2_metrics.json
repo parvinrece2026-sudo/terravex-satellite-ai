@@ -1,0 +1,9 @@
+{
+    "experiment": "002",
+    "model": "StandardScaler + SGDClassifier",
+    "validation_accuracy": 0.3025925925925926,
+    "validation_macro_f1": 0.3220214653755739,
+    "training_images": 21600,
+    "validation_images": 2700,
+    "random_state": 42
+}

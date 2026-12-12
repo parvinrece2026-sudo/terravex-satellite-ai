@@ -1,0 +1,100 @@
+﻿---
+license: mit
+tags:
+- satellite-imagery
+- land-cover-classification
+- computer-vision
+- eurosat
+- svm
+---
+
+# TERRAVEX AI
+
+## Satellite Image Land-Cover Classification
+
+TERRAVEX AI is an experimental satellite image classification project that identifies land-cover categories from RGB satellite images.
+
+## Problem
+
+Understanding land-cover patterns from satellite imagery can support environmental monitoring, land-use analysis and geographic research.
+
+## Model
+
+The selected model is a Support Vector Machine (SVM) classifier using engineered image features.
+
+Feature extraction includes:
+- RGB colour histograms.
+- Spatial colour averages.
+- Spatial colour standard deviations.
+
+Images are resized to 32 x 32 RGB pixels before feature extraction.
+
+## Dataset
+
+EuroSAT (`cm93/eurosat`)
+
+- Total images: 27,000
+- Training images: 21,600
+- Validation images: 2,700
+- Test images: 2,700
+- Number of classes: 10
+
+## Supported Classes
+
+1. Forest
+2. River
+3. Highway
+4. AnnualCrop
+5. SeaLake
+6. HerbaceousVegetation
+7. Industrial
+8. Residential
+9. PermanentCrop
+10. Pasture
+
+## Experimental Results
+
+Final untouched test split:
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 81.81% |
+| Macro F1 | 0.8102 |
+
+Validation results:
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 83.85% |
+| Macro F1 | 0.8320 |
+
+## Limitations
+
+- Highway classification is the weakest category.
+- The model was evaluated on EuroSAT imagery.
+- Performance on Indian satellite imagery has not been independently validated.
+- This is a classical machine-learning model, not a fine-tuned neural network.
+- Predictions should not be treated as authoritative geographic information.
+
+## Usage
+
+Run the prediction script from the project root:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\predict.py path\to\satellite_image.jpg
+```
+
+## Project Structure
+
+- `models/`: Trained model artifacts.
+- `scripts/`: Training, evaluation and prediction scripts.
+- `results/`: Experimental metrics.
+- `docs/`: Project documentation.
+
+## Reproducibility
+
+The training and evaluation scripts are maintained in the project repository. The selected model is saved as a Joblib artifact.
+
+## License
+
+MIT

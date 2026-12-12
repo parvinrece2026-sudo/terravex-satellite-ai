@@ -1,0 +1,9 @@
+{
+    "model": "SGDClassifier",
+    "input": "16x16 RGB",
+    "training_images": 21600,
+    "validation_images": 2700,
+    "validation_accuracy": 0.3296296296296296,
+    "validation_macro_f1": 0.28080628265813784,
+    "random_state": 42
+}

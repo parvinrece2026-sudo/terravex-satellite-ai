@@ -1,0 +1,8 @@
+{
+    "experiment": "003",
+    "model": "SVM with colour histograms and spatial features",
+    "accuracy": 0.8385185185185186,
+    "macro_f1": 0.8319749849611149,
+    "training_samples": 21600,
+    "validation_samples": 2700
+}
