@@ -98,3 +98,26 @@ The training and evaluation scripts are maintained in the project repository. Th
 ## License
 
 MIT
+
+## Desktop Application Demo
+
+TERRAVEX AI includes a local desktop interface built with Python Tkinter.
+
+### Launch the application
+
+Run from the project root:
+
+```powershell
+.\.venv\Scripts\python.exe .\scripts\terravex_app.py
+```
+
+### How to use
+
+1. Click Choose Satellite Image.
+2. Select a satellite image.
+3. Click Predict Land Cover.
+4. View the predicted land-cover category.
+
+### Manual Demo Report
+
+See [DEMO_TEST_REPORT.md](docs/DEMO_TEST_REPORT.md) for selected image predictions and observed results.
