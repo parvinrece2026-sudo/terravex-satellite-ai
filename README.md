@@ -1,4 +1,4 @@
-﻿---
+---
 license: mit
 tags:
 - satellite-imagery
@@ -23,6 +23,7 @@ Understanding land-cover patterns from satellite imagery can support environment
 The selected model is a Support Vector Machine (SVM) classifier using engineered image features.
 
 Feature extraction includes:
+
 - RGB colour histograms.
 - Spatial colour averages.
 - Spatial colour standard deviations.
@@ -56,17 +57,17 @@ EuroSAT (`cm93/eurosat`)
 
 Final untouched test split:
 
-| Metric | Result |
-|---|---:|
-| Accuracy | 81.81% |
-| Macro F1 | 0.8102 |
+| **Metric** | **Result** |
+| ---------- | ---------- |
+| Accuracy   | 81.81%     |
+| Macro F1   | 0.8102     |
 
 Validation results:
 
-| Metric | Result |
-|---|---:|
-| Accuracy | 83.85% |
-| Macro F1 | 0.8320 |
+| **Metric** | **Result** |
+| ---------- | ---------- |
+| Accuracy   | 83.85%     |
+| Macro F1   | 0.8320     |
 
 ## Limitations
 
@@ -76,12 +77,46 @@ Validation results:
 - This is a classical machine-learning model, not a fine-tuned neural network.
 - Predictions should not be treated as authoritative geographic information.
 
+## Setup and Installation
+
+### Requirements
+
+- Python 3.10 or later
+- Git
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/parvinrece2026-sudo/terravex-satellite-ai.git
+cd terravex-satellite-ai
+```
+
+### Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Activate the Environment
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Usage
 
 Run the prediction script from the project root:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts\predict.py path\to\satellite_image.jpg
+python .\scripts\predict.py path\to\satellite_image.jpg
 ```
 
 ## Project Structure
@@ -103,21 +138,21 @@ MIT
 
 TERRAVEX AI includes a local desktop interface built with Python Tkinter.
 
-### Launch the application
+### Launch the Application
 
 Run from the project root:
 
 ```powershell
-.\.venv\Scripts\python.exe .\scripts\terravex_app.py
+python .\scripts\terravex_app.py
 ```
 
-### How to use
+### How to Use
 
-1. Click Choose Satellite Image.
+1. Click **Choose Satellite Image**.
 2. Select a satellite image.
-3. Click Predict Land Cover.
+3. Click **Predict Land Cover**.
 4. View the predicted land-cover category.
 
 ### Manual Demo Report
 
-See [DEMO_TEST_REPORT.md](docs/DEMO_TEST_REPORT.md) for selected image predictions and observed results.
+See [DEMO_TEST_REPORT.md](https://github.com/parvinrece2026-sudo/terravex-satellite-ai/blob/main/docs/DEMO_TEST_REPORT.md) for selected image predictions and observed results.
